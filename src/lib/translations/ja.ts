@@ -184,12 +184,6 @@ const ja: SiteCopy = {
   contactDraftReady: "メールアプリにメッセージの下書きが開きます。内容を確認して送信してください。",
   alternativeEmail: "または、",
   emailDirectly: "メールで直接ご連絡ください",
-  chapelContactDetails: "教会の連絡先",
-  emailLabel: "メール",
-  phoneLabel: "電話",
-  worshipServices: "礼拝",
-  contactServicePlaceholder: "日曜日・埼玉県草加市",
-  viewVenues: "会場・アクセスを見る",
 };
 
 export default ja;

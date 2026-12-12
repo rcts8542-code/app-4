@@ -182,12 +182,6 @@ const en = {
   contactDraftReady: "Your email app should open with your message ready. Review it and send it from there.",
   alternativeEmail: "Alternatively, you may",
   emailDirectly: "send an email directly",
-  chapelContactDetails: "Chapel contact details",
-  emailLabel: "Email",
-  phoneLabel: "Phone",
-  worshipServices: "Worship Services",
-  contactServicePlaceholder: "Sundays, Sōka, Japan",
-  viewVenues: "View Venues and Directions",
 };
 
 export type SiteCopy = typeof en;
