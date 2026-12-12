@@ -94,7 +94,7 @@ export function downloadDecemberPrayerCalendar(copy: SiteCopy) {
     'BEGIN:VEVENT',
     `UID:rcts-online-prayer-${date}@${calendarUidDomain}`,
     `DTSTAMP:${timestamp}`,
-    `DTSTART:${calendarTimestamp(new Date(`${date}T21:30:00+09:00`))}`,
+    `DTSTART:${calendarTimestamp(new Date(`${date}T20:30:00+09:00`))}`,
     calendarText('SUMMARY', copy.prayerMeeting),
     calendarText('LOCATION', copy.zoomLocation),
     calendarText('DESCRIPTION', `${copy.devotionLeader}: ${devotion}\n${copy.worshipLeader}: ${worship}`),

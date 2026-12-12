@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import { inspectAttr } from 'kimi-plugin-inspect-react';
 
+import { cloudflare } from "@cloudflare/vite-plugin";
+
 function productionMetadata(configuredUrl?: string): Plugin {
   const siteUrl = configuredUrl ? new URL(configuredUrl) : undefined;
   if (siteUrl && (
@@ -43,7 +45,12 @@ function productionMetadata(configuredUrl?: string): Plugin {
 
 export default defineConfig(({ mode }) => ({
   base: './',
-  plugins: [inspectAttr(), react(), productionMetadata(loadEnv(mode, process.cwd(), 'VITE_').VITE_SITE_URL)],
+  plugins: [
+    inspectAttr(),
+    react(),
+    productionMetadata(loadEnv(mode, process.cwd(), 'VITE_').VITE_SITE_URL),
+    cloudflare()
+  ],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

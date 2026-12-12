@@ -21,7 +21,10 @@ export default function PrayerCareSection() {
             <a className="button button-accent" href={emailLink('Prayer request')}><HandHeart aria-hidden="true" size={19} /> {copy.prayerCareEmail}</a>
             <a className="button button-outline" href={chapelPhoneLink}><Phone aria-hidden="true" size={18} /> {copy.prayerCareCall}</a>
           </div>
-          <a className="prayer-email" href={`mailto:${chapelEmail}`}>{chapelEmail}</a>
+          <p className="prayer-assurance">{copy.prayerCareConfidentiality}</p>
+          <p className="prayer-email-line">
+            {copy.prayerCareDirectEmail} <a className="prayer-email" href={`mailto:${chapelEmail}`}>{chapelEmail}</a>
+          </p>
         </div>
         <div className="prayer-photos">
           {prayerPhotos.map(({ file, width, height, description }) => (
