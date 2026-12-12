@@ -3,7 +3,7 @@ import type { SiteCopy } from './en';
 const ja: SiteCopy = {
   serviceName: "タガログ語礼拝",
   pageTitle: "Riverside Chapel タガログ語礼拝 | 埼玉県草加市",
-  pageDescription: "東京近郊、埼玉県草加市のリバーサイドチャペルで、日曜タガログ語礼拝にご参加ください。礼拝時間、会場、礼拝動画、牧会ケアをご案内します。",
+  pageDescription: "リバーサイドチャペルのタガログ語日曜礼拝にご参加ください。礼拝時間、会場、礼拝動画、牧会ケアをご案内します。",
   language: "言語",
   skipToContent: "本文へ移動",
   mainNav: "メインナビゲーション",
@@ -35,7 +35,7 @@ const ja: SiteCopy = {
   sundayService: "日曜礼拝",
   sundayTime: "15:00〜21:00",
   serviceLocation: "礼拝会場",
-  serviceArea: "東京近郊・埼玉県草加市",
+  serviceArea: "リバーサイドチャペル",
   directions: "会場・アクセスを見る",
   introductionTitle: "信仰を分かち合い、ともに歩む。",
   introductionCopy: "草加市のリバーサイドチャペルでは、祈り、賛美、聖書のメッセージを通して、イエス・キリストをタガログ語で礼拝します。英語のスライドもあります。初めての方も、教会をお探しの方も、どうぞお越しください。",
@@ -66,7 +66,13 @@ const ja: SiteCopy = {
   playerLoading: "Facebookの動画を読み込んでいます…",
   playerFallback: "ここで動画を再生できない場合は、Facebookで直接ご覧いただけます。",
 
-  sermonTitle: "あなたを支える信仰",
+  sermonTitle: "なぜイエスはベツレヘムで生まれたのか？",
+  sermonBibleVerse: "ルカによる福音書 2章1–9節",
+  sermonEncouragement: "イエスは神の約束を成就し、すべての人に希望と愛、救いをもたらすためにこの世に来られました。その誕生は、神の約束が決して絶えることがないと私たちに思い起こさせます。",
+  hearingSermonTitle: "信仰は聞くことから始まる",
+  hearingSermonBibleVerse: "ローマの信徒への手紙 10章17節",
+  pastorRollyMata: "ロリー・マタ牧師",
+  hearingSermonEncouragement: "イエスは、神の御言葉を聞き、受け入れることで信仰が育つと教えてくださいます。これからも主の声に耳を傾け、約束を信頼し、御言葉に人生を導いていただきましょう。",
 
   communityPhoto: "輪になって座り、話し合う少人数のグループ",
   communityTitle: "あなたに合うグループを見つける",
@@ -137,10 +143,6 @@ const ja: SiteCopy = {
   youthBibleStudyTime: "日曜日 · 午後8時 · Zoom開催",
   youthBibleStudyHosts: "進行はJegs KimuraさんとCathy-Pizette Vivero Kimuraさんです。",
   youthBibleStudyLink: "Zoomのリンクとタイムゾーンを問い合わせる",
-  familyCamp: "ファミリーキャンプ2026",
-  familyCampDates: "終了した行事 · 2026年6月15〜17日",
-  familyCampDescription: "家族でキリストを礼拝し、交わりを深めるキャンプです。",
-  familyCampLink: "次回のキャンプについて問い合わせる",
 
   prayerCareTitle: "ひとりではありません。",
   prayerCareDescription: "困難なときには、牧師がともにお祈りし、カウンセリングや入院中のお見舞いを通して支えます。",
@@ -150,8 +152,10 @@ const ja: SiteCopy = {
   prayerGatheringPhoto: "ほかの人と手をつないで祈る女性",
   prayerCongregationPhoto: "会衆の中に立つ男性",
 
-  givingDescription: "皆さまの献金は、家族への食事の提供や若者の教育、福音を伝える宣教活動を支えます。",
-  givingTitle: "献金が支えになる。",
+  givingDescription: "皆さまの献金は、困っているご家族を助け、若い世代を支え、福音の希望を広めることで、神の愛を分かち合います。大小にかかわらず、一つひとつの献金が大切な力になります。",
+  givingTitle: "愛を込めて贈り、祝福を分かち合う。",
+  givingClosing: "喜びに満ちた心で献金してくださり、ありがとうございます！",
+  givingImageAlt: "木製の献金箱に献金を入れる手",
   givingLink: "献金方法を問い合わせる",
 
   contactTitle: "お問い合わせ",

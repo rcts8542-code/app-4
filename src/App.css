@@ -22,6 +22,8 @@
   outline-offset: 3px;
 }
 
+#main-content:focus { outline: none; }
+
 .site-header {
   position: sticky;
   top: .7rem;
@@ -420,10 +422,13 @@ h3 { font-size: clamp(1.125rem, 1.8vw, 1.5rem); line-height: 1.25; letter-spacin
 .prayer-photos .photo-frame { position: relative; border-radius: calc(var(--radius-panel) - .3rem); }
 .prayer-photos img { position: absolute; inset: 0; object-position: center 42%; }
 .prayer-photos .photo-frame:first-child img { object-position: 60% 42%; }
-.giving-panel { display: flex; align-items: center; gap: 1.5rem; padding: clamp(1.4rem, 4vw, 3.5rem); border: 1px solid var(--line); border-radius: var(--radius-panel); background: var(--surface); }
+.giving-panel { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(15rem, .9fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); padding: clamp(1.4rem, 4vw, 3.5rem); border: 1px solid var(--line); border-radius: var(--radius-panel); background: var(--surface); }
 .giving-panel h2 { margin-top: .5rem; }
 .giving-panel p:not(.eyebrow) { max-width: 36rem; }
-.giving-panel .button { margin-left: auto; flex: 0 0 auto; }
+.giving-panel .giving-closing { margin-top: .85rem; color: var(--ink); font-weight: 700; }
+.giving-panel .button { margin-top: 1.25rem; }
+.giving-image-frame { overflow: hidden; border-radius: var(--radius-panel); background: var(--soft); }
+.giving-image-frame img { display: block; width: 100%; height: auto; }
 
 .contact-section {
   background: var(--surface);
@@ -570,8 +575,7 @@ h3 { font-size: clamp(1.125rem, 1.8vw, 1.5rem); line-height: 1.25; letter-spacin
   .introduction-copy, .introduction .photo-frame { grid-area: auto; }
   .introduction .photo-frame { aspect-ratio: 1.35; }
   #service-times .feature-card + .feature-card { border-inline-start: 0; border-top: 1px solid var(--line); }
-  .giving-panel { align-items: flex-start; flex-direction: column; }
-  .giving-panel .button { margin-left: 0; }
+  .giving-panel { grid-template-columns: minmax(0, 1fr); }
   .event-list {
     background-image: linear-gradient(#fffffff5, #ffffffeb), url('/riverside-home-worship-mobile.jpg');
   }

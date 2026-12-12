@@ -1,7 +1,7 @@
 const en = {
   serviceName: "Tagalog Service",
   pageTitle: "Riverside Chapel Tagalog Service | Sōka, Japan",
-  pageDescription: "Join Riverside Chapel for Tagalog Sunday worship in Sōka, near Tokyo. Find service times, venues, recordings, and pastoral care.",
+  pageDescription: "Join Riverside Chapel for Tagalog Sunday worship. Find service times, venues, recordings, and pastoral care.",
   language: "Language",
   skipToContent: "Skip to content",
   mainNav: "Main navigation",
@@ -33,7 +33,7 @@ const en = {
   sundayService: "Sunday service",
   sundayTime: "3:00–9:00 PM",
   serviceLocation: "Worship venues",
-  serviceArea: "Sōka, near Tokyo",
+  serviceArea: "Riverside Chapel",
   directions: "See venues and directions",
   introductionTitle: "Faith. Community. Belonging.",
   introductionCopy: "At Riverside Chapel in Sōka, we gather in Tagalog to pray, sing, and hear a message from Scripture. English slides help everyone follow along. Whether you’re visiting for the first time or looking for a church community in Japan, you’re welcome here.",
@@ -64,7 +64,13 @@ const en = {
   playerLoading: "Loading the Facebook player…",
   playerFallback: "If the video doesn’t play here, watch it directly on Facebook.",
 
-  sermonTitle: "Faith That Carries You",
+  sermonTitle: "WHY JESUS WAS BORN IN BETHLEHEM?",
+  sermonBibleVerse: "Luke 2:1–9",
+  sermonEncouragement: "Jesus came into the world to fulfill God's promise and bring hope, love, and salvation to everyone. His birth reminds us that God's promises never fail.",
+  hearingSermonTitle: "FAITH COMES BY HEARING",
+  hearingSermonBibleVerse: "Romans 10:17",
+  pastorRollyMata: "Pastor Rolly Mata",
+  hearingSermonEncouragement: "Jesus reminds us that faith grows as we hear and receive God's Word. May we continue listening to His voice, trusting in His promises, and allowing His Word to guide our lives.",
 
   communityPhoto: "A small group seated together in conversation",
   communityTitle: "Find your community",
@@ -135,10 +141,6 @@ const en = {
   youthBibleStudyTime: "Sunday · 8:00 PM · Online via Zoom",
   youthBibleStudyHosts: "Hosted by Bro. Jegs Kimura and Sis. Cathy-Pizette Vivero Kimura.",
   youthBibleStudyLink: "Ask for the Zoom link and time zone",
-  familyCamp: "Family Camp 2026",
-  familyCampDates: "Past event · June 15–17, 2026",
-  familyCampDescription: "A camp for families to worship Christ and enjoy fellowship together.",
-  familyCampLink: "Ask about the next camp",
 
   prayerCareTitle: "You Are Not Alone.",
   prayerCareDescription: "Our pastors are here to walk with you through difficult seasons with prayer, counseling, and visits to the hospital.",
@@ -148,8 +150,10 @@ const en = {
   prayerGatheringPhoto: "A woman holding hands with others in prayer",
   prayerCongregationPhoto: "A man standing among the congregation",
 
-  givingDescription: "Your gifts help provide meals for families, support youth education, and share the gospel through missions.",
-  givingTitle: "Generosity Makes a Difference.",
+  givingDescription: "Your generous gifts share God's love by helping families in need, supporting young people, and spreading the hope of the Gospel. Every gift, big or small, makes a meaningful difference.",
+  givingTitle: "Give with Love. Be a Blessing.",
+  givingClosing: "Thank you for giving with a joyful heart!",
+  givingImageAlt: "A hand placing an offering into a wooden giving box",
   givingLink: "Ask how to give",
 
   contactTitle: "Get in touch",

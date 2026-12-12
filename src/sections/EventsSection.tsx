@@ -156,12 +156,6 @@ export default function EventsSection() {
             {archived.map(({ start, Card }) => <Card key={start} past />)}
           </div>
         )}
-        <article className="archived-camp">
-          <p className="eyebrow">{copy.familyCampDates}</p>
-          <h4>{copy.familyCamp}</h4>
-          <p>{copy.familyCampDescription}</p>
-          <a className="text-link" href={emailLink('Next Riverside Chapel Family Camp')}>{copy.familyCampLink}</a>
-        </article>
       </section>
     </section>
   );

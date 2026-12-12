@@ -9,13 +9,13 @@ const recordings = [
     title: 'sermonTitle',
     date: '2026-12-06',
     speaker: 'watchPastorName',
-    photo: 'pastor_ibes_palileo.jpg',
+    photo: 'december-6-sermon-cover.jpg',
   },
   {
     url: 'https://www.facebook.com/61574137223090/videos/1182838134209471',
-    title: 'sundayRecordingTitle',
+    title: 'hearingSermonTitle',
     date: '2026-11-29',
-    speaker: undefined,
+    speaker: 'pastorRollyMata',
     photo: 'riverside-home-worship.jpg',
   },
 ] as const;
@@ -133,7 +133,12 @@ export default function LivestreamSection() {
                 <div className="watch-card-copy">
                   <time dateTime={recording.date}>{formatDate(recording.date)}</time>
                   <h4>{copy[recording.title]}</h4>
+                  {recording.date === '2026-12-06' && <p>{copy.sermonBibleVerse}</p>}
+                  {recording.date === '2026-11-29' && <p>{copy.hearingSermonBibleVerse}</p>}
                   {recording.speaker && <p>{copy[recording.speaker]}</p>}
+                  {recording.date === '2026-12-06' && <p>{copy.sermonEncouragement}</p>}
+                  {recording.date === '2026-11-29' && <p>{copy.hearingSermonEncouragement}</p>}
+                  {recording.date === '2026-11-29' && <p><strong>{copy.sundayRecordingTitle}</strong></p>}
                   <div className="actions">
                     <button className="button button-outline" type="button" onClick={() => openRecording(recording)}>
                       <Play aria-hidden="true" size={16} />{copy.playRecording}<span className="sr-only"> · {copy[recording.title]}</span>
