@@ -33,7 +33,7 @@ const ja: SiteCopy = {
   playBackgroundMotion: "背景の動きを再生",
   planYourVisit: "礼拝へのご案内",
   sundayService: "日曜礼拝",
-  sundayTime: "15:00〜21:00",
+  sundayTime: "15:00〜17:00",
   serviceLocation: "礼拝会場",
   serviceArea: "リバーサイドチャペル",
   directions: "会場・アクセスを見る",

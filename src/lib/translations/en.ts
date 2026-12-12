@@ -31,7 +31,7 @@ const en = {
   playBackgroundMotion: "Play background motion",
   planYourVisit: "Plan your visit",
   sundayService: "Sunday service",
-  sundayTime: "3:00–9:00 PM",
+  sundayTime: "3:00–5:00 PM",
   serviceLocation: "Worship venues",
   serviceArea: "Riverside Chapel",
   directions: "See venues and directions",
