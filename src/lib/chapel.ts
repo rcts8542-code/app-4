@@ -5,8 +5,8 @@ const mapsLink = (query: string) => `https://www.google.com/maps/search/?api=1&q
 export const shindenDirectionsUrl = mapsLink('新田ミニコミュニティセンター 埼玉県草加市金明町164-2');
 export const matsubaraDirectionsUrl = mapsLink('松原ミニコミュニティセンター 埼玉県草加市旭町4-1-16');
 export const chapelEmail = 'riversidechurchtagalogservice@gmail.com';
-export const chapelPhone = '+81 48-932-3419';
-export const chapelPhoneLink = 'tel:+81489323419';
+export const chapelPhone = '+81 80-4167-6930';
+export const chapelPhoneLink = 'tel:+818041676930';
 export const chapelFacebook = 'https://www.facebook.com/profile.php?id=61574137223090';
 export const sermonFacebookVideo = 'https://www.facebook.com/61574137223090/videos/1486535196252758/';
 export const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`;
