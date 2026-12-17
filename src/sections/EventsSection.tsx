@@ -12,7 +12,7 @@ const featuredEvents = [
 
 const kidsChristmasPartyDate = kidsChristmasPartyStart.slice(0, 10);
 const decemberWorshipSchedule = [
-  { date: kidsChristmasPartyDate, assignment: 'LG-MARK' },
+  { date: '2026-12-06', assignment: 'LG-MARK' },
   { date: '2026-12-13', assignment: 'LG-JOHN' },
   { date: christmasServiceStart.slice(0, 10), assignment: null },
   { date: '2026-12-27', assignment: 'LG-LUKE' },

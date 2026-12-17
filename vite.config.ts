@@ -31,10 +31,11 @@ function productionMetadata(configuredUrl?: string): Plugin {
       const robots = ['User-agent: *', 'Allow: /'];
       if (siteUrl) {
         const location = siteUrl.href.replaceAll('&', '&amp;');
+        const partyLocation = new URL('christmas-party-location', siteUrl).href.replaceAll('&', '&amp;');
         this.emitFile({
           type: 'asset',
           fileName: 'sitemap.xml',
-          source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${location}</loc></url>\n</urlset>\n`,
+          source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${location}</loc></url>\n  <url><loc>${partyLocation}</loc></url>\n</urlset>\n`,
         });
         robots.push(`Sitemap: ${new URL('sitemap.xml', siteUrl).href}`);
       }

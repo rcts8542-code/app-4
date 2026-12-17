@@ -1,4 +1,4 @@
-import { Mail } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 import { asset, emailLink, kidsChristmasPartyStart } from '../lib/chapel';
 import { useLocale } from '../lib/locale';
 
@@ -29,10 +29,14 @@ export default function KidsChristmasAnnouncement({ past }: { past: boolean }) {
         <p className="eyebrow">{past && `${copy.pastEvent} · `}<time dateTime={kidsChristmasPartyStart}>{date} · {copy.kidsChristmasTime}</time></p>
         <h3 id="kids-christmas-title">{copy.kidsChristmasTitle}</h3>
         <p>{copy.kidsChristmasInvitation}</p>
-        <p className="event-venue-note">{copy.venueUnconfirmed}</p>
-        <a className="button button-dark" href={emailLink('Kids’ Christmas Party details')}>
-          <Mail aria-hidden="true" size={18} /> {copy.kidsChristmasLink}
-        </a>
+        <div className="actions event-actions">
+          <a className="button button-dark" href={emailLink('Kids’ Christmas Party details')}>
+            <Mail aria-hidden="true" size={18} /> {copy.kidsChristmasLink}
+          </a>
+          <a className="button button-outline" href="/christmas-party-location">
+            <MapPin aria-hidden="true" size={18} /> {copy.kidsChristmasLocationLink}
+          </a>
+        </div>
       </div>
     </article>
   );

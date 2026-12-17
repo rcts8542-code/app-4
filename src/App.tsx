@@ -11,6 +11,7 @@ import PrayerCareSection from './sections/PrayerCareSection';
 import EventsSection from './sections/EventsSection';
 import GivingSection from './sections/GivingSection';
 import ContactSection from './sections/ContactSection';
+import ChristmasPartyLocationPage from './sections/ChristmasPartyLocationPage';
 import { chapelEmail, chapelPhone, chapelPhoneLink } from './lib/chapel';
 import { LocaleContext, readLanguage, saveLanguage, translations, type Language } from './lib/locale';
 import './App.css';
@@ -18,21 +19,30 @@ import './App.css';
 const revealTargets = [
   '.section-heading', '.introduction-copy', '.photo-frame', '.visit-strip', '.feature-card', '.venue-card',
   '.announcement-card', '.event-list', '.archived-camp', '.ministry-cover', '.ministry-copy', '.watch-feature', '.watch-card',
-  '.prayer-panel', '.giving-panel', '.contact-form', '.contact-card',
+  '.prayer-panel', '.giving-panel', '.contact-form',
 ].join(', ');
 
 export default function App() {
   const [language, setLanguage] = useState(readLanguage);
   const copy = translations[language];
+  const isChristmasPartyLocation = window.location.pathname.replace(/\/+$/, '') === '/christmas-party-location';
+  const homePrefix = isChristmasPartyLocation ? '/' : '';
+  const pageTitle = isChristmasPartyLocation ? `${copy.kidsChristmasLocationPageTitle} | ${copy.serviceName}` : copy.pageTitle;
+  const pageDescription = isChristmasPartyLocation ? copy.partyPageDescription : copy.pageDescription;
 
   useEffect(() => {
     document.documentElement.lang = language;
-    document.title = copy.pageTitle;
-    document.querySelector('meta[name="description"]')?.setAttribute('content', copy.pageDescription);
-    document.querySelector('meta[property="og:title"]')?.setAttribute('content', copy.pageTitle);
-    document.querySelector('meta[property="og:description"]')?.setAttribute('content', copy.pageDescription);
+    document.title = pageTitle;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', pageDescription);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', pageTitle);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', pageDescription);
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    const baseUrl = canonical?.href ?? `${window.location.origin}/`;
+    const pageUrl = new URL(isChristmasPartyLocation ? 'christmas-party-location' : '.', baseUrl).href;
+    if (canonical) canonical.href = pageUrl;
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', pageUrl);
     document.querySelector('meta[property="og:locale"]')?.setAttribute('content', language === 'ja' ? 'ja_JP' : 'en_US');
-  }, [language, copy]);
+  }, [language, pageTitle, pageDescription, isChristmasPartyLocation]);
 
   useEffect(() => {
     if (!('IntersectionObserver' in window) || !window.matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
@@ -56,29 +66,33 @@ export default function App() {
     <LocaleContext.Provider value={language}>
       <SiteHeader onLanguageChange={changeLanguage} />
       <main id="main-content" tabIndex={-1}>
-        <HeroSection />
-        <IntroductionSection />
-        <ServiceTimesSection />
-        <VenuesSection />
-        <EventsSection />
-        <MinistriesSection />
-        <LivestreamSection />
-        <PrayerCareSection />
-        <GivingSection />
-        <ContactSection />
+        {isChristmasPartyLocation ? <ChristmasPartyLocationPage /> : (
+          <>
+            <HeroSection />
+            <IntroductionSection />
+            <ServiceTimesSection />
+            <VenuesSection />
+            <EventsSection />
+            <MinistriesSection />
+            <LivestreamSection />
+            <PrayerCareSection />
+            <GivingSection />
+            <ContactSection />
+          </>
+        )}
       </main>
       <footer className="site-footer">
         <div className="shell footer-inner">
           <div className="footer-about">
-            <a className="brand" href="#about"><SiteBrand /></a>
+            <a className="brand" href={`${homePrefix}#about`}><SiteBrand /></a>
             <p>{copy.footerDescription}</p>
           </div>
           <nav className="footer-explore" aria-label={copy.footerExplore}>
             <h2 className="footer-column-title">{copy.footerExplore}</h2>
-            <a href="#service-times">{copy.visit}</a>
-            <a href="#livestream">{copy.watch}</a>
-            <a href="#giving">{copy.giving}</a>
-            <a href="#prayer-care">{copy.prayerCare}</a>
+            <a href={`${homePrefix}#service-times`}>{copy.visit}</a>
+            <a href={`${homePrefix}#livestream`}>{copy.watch}</a>
+            <a href={`${homePrefix}#giving`}>{copy.giving}</a>
+            <a href={`${homePrefix}#prayer-care`}>{copy.prayerCare}</a>
           </nav>
           <div className="footer-contact-column">
             <h2 className="footer-column-title">{copy.contact}</h2>

@@ -1,5 +1,5 @@
-import { MapPin } from 'lucide-react';
-import { asset, christmasServiceStart, emailLink, shindenDirectionsUrl } from '../lib/chapel';
+import { Mail, MapPin } from 'lucide-react';
+import { asset, christmasServiceStart, emailLink } from '../lib/chapel';
 import { useLocale } from '../lib/locale';
 
 export default function ChristmasAnnouncement({ past }: { past: boolean }) {
@@ -17,10 +17,12 @@ export default function ChristmasAnnouncement({ past }: { past: boolean }) {
         <h3 id="christmas-title">{copy.christmasService}</h3>
         <p>{copy.christmasInvitation}</p>
         <div className="actions event-actions">
-          <a className="button button-dark" href={shindenDirectionsUrl} target="_blank" rel="noreferrer">
-            <MapPin aria-hidden="true" size={17} /> {copy.shindenVenue}<span className="sr-only">{copy.newTab}</span>
+          <a className="button button-dark" href={emailLink('Kids’ Christmas Party details')}>
+            <Mail aria-hidden="true" size={17} /> {copy.kidsChristmasLink}
           </a>
-          <a className="text-link" href={emailLink('Christmas Candlelight Service')}>{copy.christmasInquiry}</a>
+          <a className="button button-outline" href="/christmas-party-location">
+            <MapPin aria-hidden="true" size={17} /> {copy.kidsChristmasLocationLink}
+          </a>
         </div>
       </div>
     </article>

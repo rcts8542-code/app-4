@@ -4,6 +4,8 @@ const mapsLink = (query: string) => `https://www.google.com/maps/search/?api=1&q
 
 export const shindenDirectionsUrl = mapsLink('新田ミニコミュニティセンター 埼玉県草加市金明町164-2');
 export const matsubaraDirectionsUrl = mapsLink('松原ミニコミュニティセンター 埼玉県草加市旭町4-1-16');
+export const sokaCentralDirectionsUrl = mapsLink('草加市中央公民館 埼玉県草加市住吉2-9-1');
+export const sokaCentralMapEmbedUrl = 'https://www.openstreetmap.org/export/embed.html?bbox=139.8068%2C35.8281%2C139.8134%2C35.833&layer=mapnik&marker=35.83047908%2C139.8100913';
 export const chapelEmail = 'riversidechurchtagalogservice@gmail.com';
 export const chapelPhone = '+81 80-4167-6930';
 export const chapelPhoneLink = 'tel:+818041676930';
@@ -81,7 +83,7 @@ export function downloadSundayCalendar(copy: SiteCopy) {
       `RECURRENCE-ID:${calendarTimestamp(christmasRegularStart)}`,
       `DTSTART:${calendarTimestamp(christmasStart)}`,
       calendarText('SUMMARY', copy.christmasService),
-      calendarText('LOCATION', `${copy.shindenVenue}, ${copy.shindenAddress}`),
+      calendarText('LOCATION', `${copy.christmasVenue}, ${copy.christmasAddress}`),
       'END:VEVENT',
     );
   }

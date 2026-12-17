@@ -38,6 +38,7 @@ export function SiteBrand() {
 
 export default function SiteHeader({ onLanguageChange }: { onLanguageChange: (language: Language) => void }) {
   const { language, copy } = useLocale();
+  const homePrefix = window.location.pathname.replace(/\/+$/, '') === '/christmas-party-location' ? '/' : '';
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState<string>();
@@ -99,7 +100,7 @@ export default function SiteHeader({ onLanguageChange }: { onLanguageChange: (la
       }} />}
       <a className="skip-link" href="#main-content">{copy.skipToContent}</a>
       <div className="shell header-inner">
-        <a className="brand" href="#about" onClick={() => setOpen(false)}><SiteBrand /></a>
+        <a className="brand" href={`${homePrefix}#about`} onClick={() => setOpen(false)}><SiteBrand /></a>
         <div className="header-controls">
           <div className="language-control">
             <Globe2 size={16} aria-hidden="true" />
@@ -128,11 +129,11 @@ export default function SiteHeader({ onLanguageChange }: { onLanguageChange: (la
         </div>
         <nav id="site-nav" aria-label={copy.mainNav} className={open ? 'site-nav is-open' : 'site-nav'}>
           {links.map(([href, label]) => (
-            <a key={href} href={href} aria-current={activeSection === href ? 'location' : undefined} onClick={() => setOpen(false)}>
+            <a key={href} href={`${homePrefix}${href}`} aria-current={activeSection === href ? 'location' : undefined} onClick={() => setOpen(false)}>
               {copy[label]}
             </a>
           ))}
-          <a className="button button-accent nav-cta" href="#service-times" onClick={() => setOpen(false)}>
+          <a className="button button-accent nav-cta" href={`${homePrefix}#service-times`} onClick={() => setOpen(false)}>
             {copy.planYourVisit}<ArrowRight aria-hidden="true" size={17} />
           </a>
         </nav>
